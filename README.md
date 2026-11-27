@@ -214,3 +214,12 @@ If you want to translate Uptime Kuma into your language, please visit [Weblate R
 
 Feel free to correct the grammar in the documentation or code.
 My mother language is not English and my grammar is not that great.
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/louislam/uptime-kuma
